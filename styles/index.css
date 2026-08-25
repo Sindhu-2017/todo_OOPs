@@ -1,0 +1,263 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(-45deg,#0f0c29,#302b63,#24243e,#1f4068);
+    background-size:400% 400%;
+    animation:gradientBG 10s ease infinite;
+    overflow-x:hidden;
+    position:relative;
+    padding:20px;
+}
+
+/* Animated Background */
+
+@keyframes gradientBG{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+
+/* Main Container */
+
+.main-box{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(16px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.3);
+    position:relative;
+}
+
+/* Navbar */
+
+.navbar{
+    background:rgba(255,255,255,0.06);
+    border-radius:18px;
+    padding:12px 20px;
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:2rem;
+    font-weight:700;
+}
+
+/* Login Button */
+
+.login-btn{
+    background:white;
+    color:#111;
+    padding:10px 22px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.signup-btn{
+    background: white;
+    color:#111;
+    padding:10px 22px;
+    border-radius:30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition:0.3s;
+}
+
+/* Hero Section */
+
+.hero-section{
+    padding:40px 15px;
+}
+
+/* Hero Title */
+
+.hero-title{
+    font-size:3rem;
+    font-weight:800;
+    line-height:1.1;
+    color:white;
+    max-width:500px;
+}
+
+
+/* Badge */
+
+.custom-badge{
+    background:rgba(255,255,255,0.12);
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    font-size:0.9rem;
+    display:inline-block;
+}
+
+/* Start Button */
+
+.start-btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 30px;
+    border-radius:35px;
+    background:linear-gradient(to right,#6a11cb,#2575fc);
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.4s;
+    box-shadow:0 5px 18px rgba(0,0,0,0.3);
+}
+
+.start-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* Hero Image */
+
+.hero-image{
+    width:100%;
+    max-width:420px;
+    animation:floatImage 4s ease-in-out infinite;
+    filter:drop-shadow(0 15px 25px rgba(0,0,0,0.4));
+}
+
+/* Floating Animation */
+
+@keyframes floatImage{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+/* Feature Cards */
+
+.feature-card{
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    padding:25px;
+    color:white;
+    transition:0.4s;
+    height:100%;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.feature-icon{
+    font-size:2rem;
+    color:#00d4ff;
+    margin-bottom:15px;
+}
+
+/* Theme Icon */
+
+#themeToggle{
+    color:white;
+    background:rgba(255,255,255,0.08);
+    border-radius:50%;
+    width:45px;
+    height:45px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition:0.3s;
+}
+
+#themeToggle:hover{
+    transform:rotate(20deg) scale(1.05);
+}
+
+/* DARK MODE */
+
+.dark-theme{
+    background-image: linear-gradient(135deg, #e9defa 10%, #fbfcdb 100%);
+    animation:none;
+}
+
+.dark-theme::before,
+.dark-theme::after{
+    display:none;
+}
+
+.dark-theme .main-box{
+    background-image: linear-gradient(135deg, #e9defa 10%, #fbfcdb 100%);
+    backdrop-filter: blur(12px);
+}
+
+.dark-theme .navbar{
+    background-image: linear-gradient(135deg, #E5BDF6 10%, #D8DEDE 100%);
+}
+
+.dark-theme .feature-card{
+    background-image: linear-gradient(135deg, #E5BDF6 10%, #D8DEDE 100%);
+}
+
+.dark-theme .custom-badge{
+    background:#1e293b;
+}
+
+.dark-theme .hero-title,
+.dark-theme h4,
+.dark-theme p,
+.dark-theme .navbar-brand{
+    color:black !important;
+}
+
+.dark-theme .login-btn,
+.dark-theme .signup-btn{
+    background:#2563eb;
+    color:white;
+}
+
+.dark-theme .start-btn{
+    background:linear-gradient(to right,#2563eb,#06b6d4);
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+    .hero-section{
+        text-align:center;
+    }
+
+    .hero-title{
+        font-size:2.3rem;
+        margin:auto;
+    }
+
+    .hero-image{
+        max-width:320px;
+        margin-top:40px;
+    }
+
+}

@@ -1,0 +1,194 @@
+{
+  "tasks": [
+    {
+      "name": "SQL",
+      "description": "Revise SQL queries",
+      "priority": "Low",
+      "status": "Completed",
+      "createdDate": "17 May 2026",
+      "completionTime": "2026-05-21T23:51",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "rE3JOKn9i2U"
+    },
+    {
+      "name": "Assessment",
+      "description": "Start preparing for level 1 assessment",
+      "priority": "High",
+      "status": "Completed",
+      "createdDate": "17 May 2026",
+      "completionTime": "2026-05-22T23:52",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "ZptlyNmv97A"
+    },
+    {
+      "name": "Seminar",
+      "description": "Seminar in the topic of XML.",
+      "priority": "Low",
+      "status": "Started",
+      "createdDate": "20 May 2026",
+      "completionTime": "2026-08-25",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "qVrxQWSSa2I"
+    },
+    {
+      "name": "hmt watches",
+      "description": "hmt watches using AI",
+      "priority": "High",
+      "status": "Completed",
+      "createdDate": "20 May 2026",
+      "completionTime": "2026-05-28T17:02",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "Xi6R0X7Ht3U"
+    },
+    {
+      "name": "C Programming",
+      "description": "Learning C Programming Language",
+      "priority": "Low",
+      "status": "Completed",
+      "createdDate": "25 May 2026",
+      "completionTime": "2026-05-28T16:21",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "ALdadtgRzRY"
+    },
+    {
+      "name": "Test1",
+      "description": "Testing data1",
+      "priority": "Low",
+      "status": "Completed",
+      "createdDate": "25 May 2026",
+      "completionTime": "2026-05-29T17:44",
+      "deleted": false,
+      "userId": "SCZwX36dTYA",
+      "id": "_YaGLh6RiTU"
+    },
+    {
+      "name": "CSS",
+      "description": "CSS Preparation",
+      "priority": "High",
+      "status": "Completed",
+      "createdDate": "29 May 2026",
+      "completionTime": "2026-06-05",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "SucN9_BNLNM"
+    },
+    {
+      "name": "Jquery",
+      "description": "Preparing Jquery for Assessment",
+      "priority": "High",
+      "status": "Completed",
+      "createdDate": "30 May 2026",
+      "completionTime": "2026-06-13",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "fSbWJ5ld4Vc"
+    },
+    {
+      "name": "Sql",
+      "description": "sql tasks",
+      "priority": "Low",
+      "status": "Completed",
+      "createdDate": "30 May 2026",
+      "completionTime": "2026-06-03",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "86GwXxbu5uk"
+    },
+    {
+      "name": "React",
+      "description": "React Learning",
+      "priority": "Low",
+      "status": "Started",
+      "createdDate": "24 August 2026",
+      "completionTime": "2026-08-28",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "bgPytlFkvTg"
+    },
+    {
+      "name": "Js Revision",
+      "description": "JS revision",
+      "priority": "Low",
+      "status": "Started",
+      "createdDate": "25 August 2026",
+      "completionTime": "2026-08-29",
+      "deleted": false,
+      "userId": "2DiUJRJvDME",
+      "id": "JFSnRGKDUhw"
+    }
+  ],
+  "users": [
+    {
+      "fullname": "Induja S",
+      "email": "indhu234@gmail.com",
+      "mobile": "1234567890",
+      "dob": "2026-05-07",
+      "gender": "female",
+      "country": "INDIA",
+      "address": "Thekkampatty to Badarakaliamman Kovil Road",
+      "skills": [
+        "CSS"
+      ],
+      "password": "$2b$12$QboRs2x9lRHMm22R8rlDDejPP9q88s6PbBUM6Yq3wjj4GRd2RXIKq",
+      "id": "4u4f2pdc4CU"
+    },
+    {
+      "fullname": "Danusree",
+      "email": "danu123@gmail.com",
+      "mobile": "1234567890",
+      "dob": "2005-05-28",
+      "gender": "Female",
+      "country": "INDIA",
+      "address": "coimbatore,tamilnadu",
+      "password": "$2b$12$6HQ.4ucg5i1zoNE0iv0apOpHTk2l8AqdEMg3Z52hWJ/Rgox6uhYDO",
+      "id": "GaqPCpcBgHw"
+    },
+    {
+      "fullname": "Seeli",
+      "email": "seeli@gmail.com",
+      "mobile": "7878787889",
+      "dob": "2026-05-30",
+      "gender": "Female",
+      "country": "INDIA",
+      "address": "Coimbatore",
+      "password": "Seeli@123",
+      "id": "SCZwX36dTYA"
+    },
+    {
+      "fullname": "SINDHUJA S",
+      "email": "sindhujas388@gmail.com",
+      "mobile": "1234567890",
+      "dob": "2026-05-27",
+      "gender": "Female",
+      "country": "INDIA",
+      "address": "Thekkampatty to Badarakaliamman Kovil Road",
+      "password": "$2b$12$6HQ.4ucg5i1zoNE0iv0apOpHTk2l8AqdEMg3Z52hWJ/Rgox6uhYDO",
+      "skills": [
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "id": "2DiUJRJvDME"
+    },
+    {
+      "fullname": "Kavi",
+      "email": "kavi@gmail.com",
+      "mobile": "1234567890",
+      "dob": "2012-08-18",
+      "gender": "Female",
+      "country": "INDIA",
+      "address": "Coimbatore",
+      "password": "$2b$10$xWgUkL/hfXyyGbxYq.ZJn.zSvsSMHURv503QGCmEDPsCGpJAqdXIa",
+      "skills": [
+        "CSS",
+        "JavaScript"
+      ],
+      "id": "k7VfywZiH9k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

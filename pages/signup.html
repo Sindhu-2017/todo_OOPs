@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Signup Form</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            min-height:100vh;
+            background:linear-gradient(to right,#141e30,#243b55);
+        }
+
+        /* Card */
+        .card{
+            border:none;
+            border-radius:24px;
+        }
+
+        /* Heading */
+        h2{
+            font-weight:700;
+            color:#1e1e2f;
+        }
+
+        /* Inputs */
+
+        .form-control,
+        .form-select,
+        .input-group-text{
+            border-radius:14px;
+        }
+
+        /* Focus */
+
+        .form-control:focus,
+        .form-select:focus{
+            box-shadow:none;
+            border-color:#6a11cb;
+        }
+
+        /* Button */
+
+        .btn-dark{
+            background:linear-gradient(to right,#6a11cb,#2575fc);
+            border:none;
+            border-radius:14px;
+            transition:0.3s;
+        }
+
+        /* Hover */
+
+        .btn-dark:hover{
+            transform:translateY(-2px);
+            box-shadow:0 8px 18px rgba(0,0,0,0.2);
+        }
+
+        /* Checkbox */
+
+        .form-check-input:checked{
+            background-color:#6a11cb;
+            border-color:#6a11cb;
+        }
+
+        /* Links */
+
+        a{
+            text-decoration:none;
+            color:#2575fc;
+            font-weight:600;
+        }
+        .dark-theme{
+            background-image: linear-gradient(135deg, #e9defa 10%, #fbfcdb 100%);
+
+        }
+
+        .dark-theme .card{
+            background-image: linear-gradient(135deg, #e9defa 10%, #fbfcdb 100%);
+            backdrop-filter: blur(12px);
+        }
+
+        .dark-theme h2,
+        .dark-theme h3,
+        .dark-theme .form-label,
+        .dark-theme p{
+            color:black !important;
+        }
+
+        .dark-theme .form-control,
+        .dark-theme .form-select{
+            background:#334155;
+            color:white;
+            border:1px solid #64748b;
+        }
+
+        .dark-theme .input-group-text{
+            background:#475569;
+            color:white;
+            border:1px solid #64748b;
+        }
+
+        .dark-theme .form-control::placeholder{
+            color:#cbd5e1;
+        }
+
+        .dark-theme .form-check-label{
+            color:black;
+        }
+
+        .dark-theme a{
+            color:#60a5fa;
+        }
+        /* Radio + Checkbox Checked */
+
+        .dark-theme .form-check-input:checked{
+            background-color:#8b5cf6;
+            border-color:#8b5cf6;
+        }
+
+        /* Focus Effect */
+
+        .dark-theme .form-check-input:focus{
+            border-color:#8b5cf6;
+            box-shadow:0 0 0 0.2rem rgba(139,92,246,0.25);
+        }
+
+        /* Radio + Checkbox Border */
+
+        .dark-theme .form-check-input{
+            border:2px solid #8b5cf6;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <div id="successMsg"  class="alert alert-success d-none position-fixed top-0 start-50 translate-middle-x mt-3"
+     style="z-index:9999;"  role="alert">
+        Registration Successful! Redirecting to Login Page...
+    </div>
+    <button class="btn btn-dark position-fixed top-0 end-0 m-3" id="themeToggle">
+        <i class="bi bi-moon-stars-fill"></i>
+    </button>
+    <div class="container d-flex justify-content-center align-items-center min-vh-100 py-4">
+
+        <div class="card shadow-lg col-lg-6 col-md-8 col-12">
+
+            <div class="card-body p-4">
+
+                <form id="signupForm" class="d-grid gap-2">
+
+                    <!-- TITLE -->
+
+                    <h2 class="text-center fw-bold mb-4">
+                        Create Account
+                    </h2>
+
+                    <!-- FULLNAME -->
+
+                    <label class="form-label fw-semibold">
+                        Fullname <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-person"></i>
+                        </span>
+
+                        <input type="text" class="form-control" id="fullname">
+
+                        <div class="invalid-feedback">
+                            Fullname must contain only letters and spaces.
+                        </div>
+
+                    </div>
+
+                    <!-- EMAIL -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Email <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-envelope"></i>
+                        </span>
+
+                        <input type="email" class="form-control" id="email">
+
+                        <div class="invalid-feedback">
+                            Enter valid email address.
+                        </div>
+
+                    </div>
+
+                    <!-- MOBILE -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Phone Number <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-telephone"></i>
+                        </span>
+
+                        <input type="tel" class="form-control" id="mnumber">
+
+                        <div class="invalid-feedback">
+                            Enter valid 10 digit mobile number.
+                        </div>
+
+                    </div>
+
+                    <!-- DOB -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Date of Birth <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-calendar-date"></i>
+                        </span>
+
+                        <input type="date" class="form-control" id="dob">
+
+                        <div class="invalid-feedback">
+                            Select date of birth.
+                        </div>
+
+                    </div>
+
+                    <!-- GENDER -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Gender <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="border rounded-4 p-3">
+
+                        <div class="form-check form-check-inline">
+
+                            <input class="form-check-input" type="radio" name="gender" value="Male" id="male">
+
+                            <label class="form-check-label" for="male">
+                                Male
+                            </label>
+
+                        </div>
+
+                        <div class="form-check form-check-inline">
+
+                            <input class="form-check-input" type="radio" name="gender" value="Female" id="female">
+
+                            <label class="form-check-label" for="female">
+                                Female
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <div class="text-danger d-none mt-1" id="genderError">
+                        Please select gender.
+                    </div>
+
+                    <!-- COUNTRY -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Country <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="has-validation">
+
+                        <select class="form-select" id="country">
+
+                            <option value="">Select Country</option>
+
+                            <option>INDIA</option>
+
+                            <option>USA</option>
+
+                            <option>UK</option>
+
+                        </select>
+
+                        <div class="invalid-feedback">
+                            Select country.
+                        </div>
+
+                    </div>
+
+                    <!-- ADDRESS -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Address <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-geo-alt"></i>
+                        </span>
+
+                        <textarea class="form-control" id="address"></textarea>
+
+                        <div class="invalid-feedback">
+                            Address should contain minimum 10 characters.
+                        </div>
+
+                    </div>
+
+                    <!-- SKILLS -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Skills <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="border rounded-4 p-3">
+
+                        <div class="row g-2">
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="form-check">
+
+                                    <input class="form-check-input" type="checkbox" value="HTML" name="skills" id="html">
+
+                                    <label class="form-check-label" for="html">
+                                        HTML
+                                    </label>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="form-check">
+
+                                    <input class="form-check-input" type="checkbox" value="CSS" name="skills" id="css">
+
+                                    <label class="form-check-label" for="css">
+                                        CSS
+                                    </label>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="form-check">
+
+                                    <input class="form-check-input" type="checkbox" value="JavaScript" name="skills" id="javascript">
+
+                                    <label class="form-check-label" for="javascript">
+                                        JavaScript
+                                    </label>
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-6 col-md-3">
+
+                                <div class="form-check">
+
+                                    <input class="form-check-input" type="checkbox" value="Bootstrap" name="skills" id="bootstrap">
+
+                                    <label class="form-check-label" for="bootstrap">
+                                        Bootstrap
+                                    </label>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="text-danger d-none mt-2" id="skillsError">
+                        Please select at least one skill.
+                    </div>
+
+                    <!-- PASSWORD -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Password <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-lock"></i>
+                        </span>
+
+                        <input type="password" class="form-control" id="password">
+
+                        <div class="invalid-feedback">
+                            Password must contain minimum 8 characters,
+                            1 uppercase,
+                            1 lowercase,
+                            1 number and
+                            1 special character.
+                        </div>
+
+                    </div>
+
+                    <!-- CONFIRM PASSWORD -->
+
+                    <label class="form-label fw-semibold mt-3">
+                        Confirm Password <span class="text-danger">*</span>
+                    </label>
+
+                    <div class="input-group has-validation">
+
+                        <span class="input-group-text">
+                            <i class="bi bi-shield-lock"></i>
+                        </span>
+
+                        <input type="password" class="form-control" id="confirmPassword">
+
+                        <div class="invalid-feedback">
+                            Passwords do not match.
+                        </div>
+
+                    </div>
+
+                    <!-- BUTTON -->
+
+                    <button type="submit" class="btn btn-dark w-100 mt-4 py-3 fw-semibold">
+                        Signup
+                    </button>
+
+                </form>
+
+                <!-- LOGIN -->
+
+                <p class="text-dark text-center mt-3 fs-5">
+
+                    Already Registered?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bcryptjs@3.0.3/umd/index.js"></script>
+    <script src="../scripts/common.js"></script>
+    <script src="../scripts/classes/users.js"></script>
+    <script src="../scripts/signup.js"></script>
+    <script>
+        const themeToggle = document.getElementById("themeToggle");
+
+        // load Saved theme
+        loadTheme(themeToggle);
+
+        // toggle theme
+        themeToggle.addEventListener("click", () => themeChange(themeToggle));
+    </script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

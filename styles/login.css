@@ -1,0 +1,93 @@
+body{
+    min-height:100vh;
+    background:linear-gradient(to right,#141e30,#243b55);
+}
+
+/* Login Card */
+
+.card{
+    border:none;
+    border-radius:24px;
+}
+
+/* Title */
+
+h3{
+    font-weight:700;
+    color:#1e1e2f;
+}
+
+/* Inputs */
+
+.form-control,
+.input-group-text{
+    border-radius:14px;
+    padding:12px;
+}
+
+/* Input Focus */
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#6a11cb;
+}
+
+/* Button */
+
+.btn-dark{
+    background:linear-gradient(to right,#6a11cb,#2575fc);
+    border:none;
+    border-radius:14px;
+    transition:0.3s;
+}
+
+/* Hover Effect */
+
+.btn-dark:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 18px rgba(0,0,0,0.2);
+}
+
+/* Signup Link */
+
+a{
+    text-decoration:none;
+    color:#2575fc;
+    font-weight:600;
+}
+.dark-theme{
+    background-image: linear-gradient(135deg, #e9defa 10%, #fbfcdb 100%);
+}
+
+.dark-theme .card{
+    background-image: linear-gradient(135deg, #e9defa 10%, #fbfcdb 100%);
+    backdrop-filter: blur(12px);
+}
+
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme .form-label,
+.dark-theme p{
+    color:black !important;
+
+}
+
+.dark-theme .form-control{
+    background:#334155;
+    color:white;
+    border:1px solid #64748b;
+}
+
+.dark-theme .input-group-text{
+    background:#475569;
+    color:white;
+    border:1px solid #64748b;
+}
+
+.dark-theme .form-control::placeholder{
+    color:#cbd5e1;
+}
+
+.dark-theme a{
+    color:#60a5fa;
+}
