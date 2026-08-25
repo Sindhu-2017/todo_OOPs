@@ -120,6 +120,50 @@
       "deleted": false,
       "userId": "2DiUJRJvDME",
       "id": "JFSnRGKDUhw"
+    },
+    {
+      "name": "Javascript Revision",
+      "description": "Javascript revision",
+      "priority": "Medium",
+      "status": "Started",
+      "createdDate": "25 August 2026",
+      "completionTime": "2026-08-29",
+      "deleted": true,
+      "userId": "k7VfywZiH9k",
+      "id": "Cqb_w2I7fhE"
+    },
+    {
+      "name": "C++",
+      "description": "C++ Problem Solving",
+      "priority": "High",
+      "status": "Not Started",
+      "createdDate": "25 August 2026",
+      "completionTime": "2026-09-05",
+      "deleted": false,
+      "userId": "k7VfywZiH9k",
+      "id": "4pePLyWxEF0"
+    },
+    {
+      "name": "Sql",
+      "description": "SQL Revision",
+      "priority": "Low",
+      "status": "Not Started",
+      "createdDate": "25 August 2026",
+      "completionTime": "2026-08-26",
+      "deleted": false,
+      "userId": "k7VfywZiH9k",
+      "id": "phL4ZUj6bCg"
+    },
+    {
+      "name": "Jquery",
+      "description": "JQuery Revision",
+      "priority": "High",
+      "status": "Not Started",
+      "createdDate": "25 August 2026",
+      "completionTime": "2026-08-29",
+      "deleted": false,
+      "userId": "k7VfywZiH9k",
+      "id": "LOBdedMXj40"
     }
   ],
   "users": [
@@ -188,6 +232,21 @@
         "JavaScript"
       ],
       "id": "k7VfywZiH9k"
+    },
+    {
+      "fullname": "Kavi",
+      "email": "kavi@gmail.com",
+      "mobile": "1234567890",
+      "dob": "2012-08-22",
+      "gender": "Female",
+      "country": "INDIA",
+      "address": "Coimbatore",
+      "password": "$2b$10$T8Kjj8pPVT0cy41jcCwow.v/WKs27TZNfs9KpW7pl0wcUGdyfDUvm",
+      "skills": [
+        "CSS",
+        "JavaScript"
+      ],
+      "id": "lMh5mEsQK6c"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

@@ -28,12 +28,7 @@ async function toast(toast,icon,title,position,showConfirmButton,timer,timerProg
         timerProgressBar:timerProgressBar
     });
 }
-async function hashPassword(password) {
-    return await bcrypt.hash(password,10);
-}
-async function comparePassword(password,hash) {
-    return await bcrypt.compare(password,hash);
-}
+
 function themeChange(themeBtn){
     document.body.classList.toggle("dark-theme");
 
@@ -52,4 +47,10 @@ function loadTheme(themeBtn){
         document.body.classList.add("dark-theme");
         themeBtn.innerHTML='<i class="bi bi-sun-fill"></i>';
     }
+}
+async function hashPassword(password) {
+    return await bcrypt.hash(password,10);
+}
+async function comparePassword(password,hash) {
+    return await bcrypt.compare(password,hash);
 }
